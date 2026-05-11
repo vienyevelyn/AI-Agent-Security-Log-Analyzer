@@ -1,0 +1,5 @@
+May 11 21:00:01 server-vm sshd[2104]: Failed password for root from 192.168.1.105 port 45234 ssh2
+May 11 21:00:03 server-vm sshd[2104]: Failed password for root from 192.168.1.105 port 45236 ssh2
+May 11 21:00:10 server-vm sshd[2104]: Failed password for admin from 192.168.1.105 port 45240 ssh2
+May 11 21:00:15 server-vm sshd[2104]: Accepted password for root from 192.168.1.105 port 45242 ssh2
+May 11 21:06:12 server-vm root: ALERT: Unauthorized access to /etc/shadow attempted.
