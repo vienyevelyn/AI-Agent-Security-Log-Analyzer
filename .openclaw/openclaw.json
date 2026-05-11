@@ -15,7 +15,6 @@
     "mode": "local",
     "auth": {
       "mode": "token",
-      "token": "7f48a88115962c670f49b63f907024868043cd0141d81a51"
     },
     "port": 18789,
     "bind": "loopback",
